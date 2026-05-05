@@ -1,0 +1,26 @@
+# Java build outputs
+bin/
+*.class
+
+# Eclipse files
+.settings/
+.project
+.classpath
+
+# VS Code files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ files (if ever used)
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Generated metadata
+*.tmp
+*.swp
